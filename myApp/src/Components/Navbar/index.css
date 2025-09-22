@@ -1,0 +1,38 @@
+.navbar {
+  display: flex;
+    justify-content: space-between;
+  align-items: center;
+  background-color: #191a1d;
+  padding: 6px 45px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+
+}
+
+.navbar-brand-name {
+  font-weight: bold;
+  font-size: 30px;
+  border: 2px solid #4b6cc1;
+  padding: 5px 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-links  {
+  font-size: 17px;
+  
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding-right: 90px;
+  margin-right: 50px;
+}
+a{
+    padding: 20px;
+    text-decoration: none;
+    color: #9aa5b1;
+}
+
+.navbar-links a:hover {
+  color: #4b6cc1;
+}

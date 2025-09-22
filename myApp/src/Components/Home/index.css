@@ -1,0 +1,55 @@
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #191a1d;
+  height: 100vh;
+  padding: 0 10%;
+  flex-wrap: wrap;
+}
+
+.banner-left {
+  flex: 1;
+  color: white;
+}
+
+.banner-heading {
+  font-size: 48px;
+  font-family: "Roboto", sans-serif;
+}
+
+.name-highlight {
+  color: #4b6cc1;
+}
+
+.banner-subtitle {
+  font-size: 24px;
+  color: #9aa5b1;
+  margin-top: 10px;
+}
+
+.contact-btn {
+  background-color: #4b6cc1;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.contact-btn:hover {
+  background-color: #3a54a6;
+}
+
+.banner-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.banner-image {
+  width: 80%;
+  border-radius: 180px;
+}

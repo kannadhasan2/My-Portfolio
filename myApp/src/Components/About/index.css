@@ -1,0 +1,17 @@
+.about {
+  display: flex;
+  align-items: center;
+  padding: 100px 10%;
+  gap: 50px;
+}
+
+.about-left img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+}
+
+.about-right h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
